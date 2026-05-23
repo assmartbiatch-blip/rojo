@@ -1,0 +1,453 @@
+/* ==================== RESET Y ESTILOS GLOBALES ==================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Cursor personalizado: MANO ESQUELETO (Y2K grunge) */
+body {
+    background: #000000;
+    font-family: 'Courier New', 'Impact', 'Arial Black', monospace;
+    color: #ffffff;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><polygon points="8,4 8,28 16,24 20,28 24,24 24,8 20,4 16,8 12,4" fill="white" stroke="black" stroke-width="1.5"/><circle cx="14" cy="12" r="1.5" fill="black"/><circle cx="20" cy="12" r="1.5" fill="black"/><path d="M15 18 L19 18" stroke="black" stroke-width="2"/><path d="M12 20 L10 24 M22 20 L24 24" stroke="black" stroke-width="2"/><rect x="13" y="6" width="8" height="2" fill="black"/></svg>') 16 8, auto;
+    background-image: radial-gradient(rgba(255, 0, 0, 0.08) 1px, transparent 1px);
+    background-size: 28px 28px;
+    animation: tvNoise 0.3s infinite;
+}
+
+/* Efecto de ruido de TV (sutil) */
+@keyframes tvNoise {
+    0% { background-position: 0 0; opacity: 0.98; }
+    100% { background-position: 4px 4px; opacity: 1; }
+}
+
+/* Scroll estilo Windows 98 */
+::-webkit-scrollbar {
+    width: 16px;
+    background: #c0c0c0;
+}
+::-webkit-scrollbar-thumb {
+    background: #800000;
+    border: 2px solid #ff4d4d;
+    box-shadow: inset -1px -1px 0 #400000, inset 1px 1px 0 #ffb3b3;
+}
+::-webkit-scrollbar-track {
+    background: #c0c0c0;
+    border: 1px solid #808080;
+}
+
+/* ==================== LAYOUT Y BORDES SEGURIDAD ==================== */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 20px 24px 40px;
+    border-left: 6px solid #ff1a1a;
+    border-right: 6px solid #ff1a1a;
+    box-shadow: 0 0 0 4px black, 0 0 0 8px #ff4d4d;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(1px);
+}
+
+section {
+    margin: 70px 0;
+    border-bottom: 2px dashed #ff3333;
+    padding-bottom: 40px;
+}
+
+.hero {
+    text-align: center;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* ==================== TIPOGRAFÍA Y EFECTOS ==================== */
+h1, h2, h3 {
+    font-family: 'Impact', 'Arial Black', 'Courier New', monospace;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 4px 4px 0px #990000, 2px 2px 0px black;
+}
+
+h1 {
+    font-size: clamp(3.5rem, 12vw, 7rem);
+    background: linear-gradient(135deg, #ff0000, #660000, #ff4d4d);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 2.4rem;
+    border-left: 12px solid #ff0000;
+    padding-left: 20px;
+    margin-bottom: 40px;
+    color: #ffcccc;
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.magic-sub {
+    font-size: 1.8rem;
+    font-family: 'Courier New', monospace;
+    background: black;
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #ff4d4d;
+    box-shadow: 5px 5px 0 #990000;
+    margin-top: 15px;
+}
+
+.hero-image {
+    margin: 30px 0;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 700px;
+    border: 5px solid #990000;
+    filter: contrast(1.2) saturate(1.6);
+    box-shadow: 10px 10px 0 black;
+}
+
+/* Botón blink 2000s */
+.btn-blink {
+    background: #990000;
+    border: 3px outset #ff6666;
+    color: white;
+    padding: 12px 28px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    font-family: monospace;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 25px;
+    transition: 0.05s linear;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><polygon points="8,4 8,28 16,24 20,28 24,24 24,8 20,4 16,8 12,4" fill="white" stroke="black" stroke-width="1.5"/><circle cx="14" cy="12" r="1.5" fill="black"/><circle cx="20" cy="12" r="1.5" fill="black"/><path d="M15 18 L19 18" stroke="black" stroke-width="2"/><path d="M12 20 L10 24 M22 20 L24 24" stroke="black" stroke-width="2"/><rect x="13" y="6" width="8" height="2" fill="black"/></svg>') 16 8, pointer;
+}
+
+.btn-blink:hover {
+    background: #ff0000;
+    border: 3px inset #ff9999;
+    transform: scale(0.98);
+    animation: glitch 0.15s infinite;
+}
+
+@keyframes glitch {
+    0% { text-shadow: -2px 0 red, 2px 0 blue; opacity: 0.9; }
+    100% { text-shadow: 2px 0 red, -2px 0 blue; opacity: 1; }
+}
+
+/* =============== SECCIÓN ÍCONOS GEOMÉTRICOS (Y2K + DARIA) =============== */
+.services-icons {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 50px 0;
+}
+
+.icon-card {
+    text-align: center;
+    background: #111;
+    padding: 25px 20px;
+    width: 180px;
+    border: 2px solid #ff4d4d;
+    box-shadow: 8px 8px 0 #4d0000;
+    transition: 0.2s;
+}
+
+.icon-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 12px 12px 0 #ff0000;
+    background: #1a1a1a;
+}
+
+.icon-symbol {
+    font-size: 4.5rem;
+    filter: drop-shadow(2px 2px 0 #ff0000);
+}
+
+.icon-card span {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* =============== PAQUETES ESTILO CD JEWEL CASE =============== */
+.pack-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+    margin-top: 25px;
+}
+
+.cd-card {
+    background: #0a0a0a;
+    border: 1px solid #b30000;
+    padding: 20px 18px 25px;
+    box-shadow: 5px 5px 0 #660000, inset 0 0 15px rgba(255,0,0,0.2);
+    transition: all 0.2s ease;
+    position: relative;
+    backdrop-filter: blur(2px);
+}
+
+.cd-card:hover {
+    transform: rotate(0.5deg) scale(1.01);
+    box-shadow: 8px 8px 0 #ff1a1a;
+    border-color: #ff6666;
+    animation: glitch 0.08s infinite;
+}
+
+.price {
+    font-size: 1.9rem;
+    font-weight: bold;
+    color: #ff8080;
+    margin: 20px 0 10px;
+    border-top: 2px dotted #ff4d4d;
+    padding-top: 12px;
+}
+
+.feature-list {
+    list-style: none;
+    margin: 15px 0;
+    font-size: 0.85rem;
+    font-family: monospace;
+}
+
+.feature-list li {
+    margin: 8px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+.feature-list li::before {
+    content: "📀";
+    position: absolute;
+    left: 0;
+    top: -1px;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background: #25D366;
+    color: black;
+    padding: 8px 18px;
+    font-weight: bold;
+    font-family: monospace;
+    text-decoration: none;
+    margin-top: 20px;
+    border: 2px solid white;
+    transition: 0.1s linear;
+}
+
+.whatsapp-btn:hover {
+    background: #128C7E;
+    color: white;
+    box-shadow: 0 0 8px #25D366;
+    transform: scale(0.97);
+}
+
+.note-legal {
+    font-size: 0.75rem;
+    margin-top: 30px;
+    text-align: center;
+    color: #a55;
+}
+
+/* ==================== FOOTER + REPRODUCTOR WINAMP ==================== */
+footer {
+    margin-top: 70px;
+    background: #030303;
+    border-top: 4px solid #ff3333;
+    padding: 35px 20px 25px;
+    text-align: center;
+}
+
+.winamp {
+    background: #1f1f2b;
+    border: 3px solid #7a7a8c;
+    padding: 14px 20px;
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 35px;
+    box-shadow: inset 2px 2px 0 #48485e, 6px 6px 0 black;
+    font-family: monospace;
+}
+
+.winamp-title {
+    font-weight: bold;
+    color: #ff9999;
+}
+
+.winamp-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.winamp button {
+    background: #2a2a35;
+    border: 2px outset #aaaaaa;
+    color: #ffb3b3;
+    font-size: 1.2rem;
+    padding: 4px 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.winamp button:active {
+    border: 2px inset #888;
+}
+
+.track-info {
+    background: black;
+    padding: 5px 15px;
+    color: #0f0;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    font-family: monospace;
+}
+
+.contacto {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.contacto a {
+    color: #ff9999;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-bottom: 2px dotted #ff4d4d;
+}
+
+.contacto a:hover {
+    color: #ff0000;
+    border-bottom-color: #ff0000;
+}
+
+.visit-counter {
+    font-family: 'Courier New', monospace;
+    background: black;
+    padding: 8px 20px;
+    display: inline-block;
+    border: 1px solid red;
+    margin: 15px 0;
+    font-size: 1rem;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 0.7rem;
+    border-top: 1px solid #990000;
+    padding-top: 15px;
+}
+
+/* ==================== FIGURAS GEOMÉTRICAS FLOTANTES Y2K ==================== */
+.shape-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.shape-bg div {
+    position: absolute;
+    background: rgba(255, 0, 0, 0.08);
+    border: 2px solid rgba(255, 70, 70, 0.3);
+}
+
+.circle1 {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    top: 10%;
+    left: -80px;
+}
+
+.rect1 {
+    width: 180px;
+    height: 180px;
+    bottom: 20%;
+    right: -60px;
+    transform: rotate(25deg);
+}
+
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 80px solid transparent;
+    border-right: 80px solid transparent;
+    border-bottom: 140px solid rgba(255, 0, 0, 0.08);
+    bottom: 5%;
+    left: 5%;
+}
+
+.linea {
+    width: 100%;
+    height: 3px;
+    background: #ff0000;
+    top: 40%;
+    left: 0;
+    transform: rotate(-12deg);
+}
+
+.dots {
+    width: 300px;
+    height: 300px;
+    top: 50%;
+    right: 10%;
+    background-image: radial-gradient(#ff0000 2px, transparent 2px);
+    background-size: 20px 20px;
+    border: none;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 700px) {
+    .container {
+        padding: 12px 16px;
+        border-left: 3px solid #ff1a1a;
+        border-right: 3px solid #ff1a1a;
+    }
+    
+    h2 {
+        font-size: 1.8rem;
+    }
+    
+    .cd-card {
+        margin: 0 5px;
+    }
+    
+    .winamp {
+        flex-direction: column;
+    }
+    
+    .services-icons {
+        gap: 15px;
+    }
+    
+    .icon-card {
+        width: 130px;
+        padding: 15px 10px;
+    }
+    
+    .icon-symbol {
+        font-size: 3rem;
+    }
+}

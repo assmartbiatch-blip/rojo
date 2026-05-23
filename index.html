@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>ROJO • hacemos magia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23ff0000'/><text x='50' y='72' font-size='60' text-anchor='middle' fill='white'>✨</text></svg>">
+</head>
+<body>
+
+<!-- Elementos decorativos flotantes (formas geométricas Y2K) -->
+<div class="shape-bg">
+    <div class="circle1"></div>
+    <div class="rect1"></div>
+    <div class="triangle"></div>
+    <div class="linea"></div>
+    <div class="dots"></div>
+</div>
+
+<div class="container">
+    <!-- HERO -->
+    <section class="hero">
+        <h1>ROJO</h1>
+        <div class="magic-sub">✨ hacemos magia ✨</div>
+        <div class="hero-image">
+            <img src="https://picsum.photos/id/20/700/350?grayscale&seed=y2k" alt="estética Y2K">
+        </div>
+        <a href="#packages" class="btn-blink">📀 VER PAQUETES 📀</a>
+    </section>
+
+    <!-- QUÉ HACEMOS (GEOMETRÍA + ICONOS) -->
+    <section>
+        <h2>// SERVICIOS</h2>
+        <div class="services-icons">
+            <div class="icon-card">
+                <div class="icon-symbol">📹</div>
+                <span>GRABACIÓN</span>
+            </div>
+            <div class="icon-card">
+                <div class="icon-symbol">✂️</div>
+                <span>EDICIÓN</span>
+            </div>
+            <div class="icon-card">
+                <div class="icon-symbol">📈</div>
+                <span>ADS</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAQUETES (4 CDs) -->
+    <section id="packages">
+        <h2>// EDICIÓN LIMITADA</h2>
+        <div class="pack-grid">
+            <!-- ESSENTIAL -->
+            <div class="cd-card">
+                <h3>📀 ESSENTIAL</h3>
+                <div class="price">$100 / mes</div>
+                <ul class="feature-list">
+                    <li>4 Posts + 4 Reels</li>
+                    <li>1 día grabación/mes</li>
+                    <li>Publicación + Ads</li>
+                    <li>Reunión previa</li>
+                    <li>Gestión de modelo (opcional)</li>
+                </ul>
+                <a href="https://wa.me/5824227770446?text=Hola%20ROJO,%20quiero%20el%20PLAN%20ESSENTIAL%20de%20redes%20sociales" target="_blank" class="whatsapp-btn">💬 CONTRATAR</a>
+            </div>
+            <!-- PRO GROWTH -->
+            <div class="cd-card">
+                <h3>⚡ PRO GROWTH</h3>
+                <div class="price">$200 / mes</div>
+                <ul class="feature-list">
+                    <li>6 Posts + 8 Reels</li>
+                    <li>2 días grabación/mes</li>
+                    <li>Estrategia + Ads segmentados</li>
+                    <li>Guión conceptual</li>
+                    <li>Gestión de modelo incluida</li>
+                </ul>
+                <a href="https://wa.me/5824227770446?text=Quiero%20el%20PLAN%20PRO%20GROWTH%20con%20ROJO" target="_blank" class="whatsapp-btn">💬 ACELERAR</a>
+            </div>
+            <!-- PREMIUM OMNIPRESENCIA -->
+            <div class="cd-card">
+                <h3>👁️ PREMIUM</h3>
+                <div class="price">$300 / mes</div>
+                <ul class="feature-list">
+                    <li>10 Posts + 10 Reels + Historias</li>
+                    <li>3 días filmación/mes</li>
+                    <li>Dirección de arte + locaciones</li>
+                    <li>Parrilla mensual + ads avanzados</li>
+                    <li>Modelos y preproducción total</li>
+                </ul>
+                <a href="https://wa.me/5824227770446?text=Necesito%20OMNIPRESENCIA%20ROJO%20Premium" target="_blank" class="whatsapp-btn">💬 DOMINAR</a>
+            </div>
+            <!-- WEB BONUS - CUARTO PAQUETE -->
+            <div class="cd-card">
+                <h3>🌐 WEB</h3>
+                <div class="price">a consultar</div>
+                <ul class="feature-list">
+                    <li>Diseño responsive 100%</li>
+                    <li>Hasta 5 secciones + contacto</li>
+                    <li>HTML/CSS/JS limpio</li>
+                    <li>Integración WhatsApp</li>
+                    <li>Listo para GitHub Pages</li>
+                </ul>
+                <a href="https://wa.me/5824227770446?text=Hola%20ROJO,%20quisiera%20presupuesto%20para%20una%20web" target="_blank" class="whatsapp-btn">💬 PEDIR WEB</a>
+            </div>
+        </div>
+        <p class="note-legal">💡 Presupuesto de Ads y honorarios de modelos corren por cuenta del cliente. Pago 100% al entregar material (tasa BCV si aplica).</p>
+    </section>
+
+    <!-- FOOTER + WINAMP + CONTADOR -->
+    <footer>
+        <!-- REPRODUCTOR WINAMP -->
+        <div class="winamp">
+            <div class="winamp-title">🎧 WINAMP 2K</div>
+            <div class="winamp-controls">
+                <button id="playBtn">▶ PLAY</button>
+                <button id="pauseBtn">⏸ PAUSE</button>
+                <button id="muteBtn">🔇 MUTE</button>
+            </div>
+            <div class="track-info" id="trackName">🔴 I Want It That Way (sample)</div>
+        </div>
+        <audio id="y2kPlayer" preload="auto"></audio>
+
+        <div class="contacto">
+            <a href="https://wa.me/5824227770446" target="_blank">📱 +58 424 2777046</a>
+            <a href="mailto:ingenieria.roh@gmail.com">✉️ ingenieria.roh@gmail.com</a>
+        </div>
+        <div class="visit-counter" id="counterDisplay">👁️ VISITAS: CARGANDO...</div>
+        <div class="copyright">ROJO // hacemos magia // 2000-algo</div>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
